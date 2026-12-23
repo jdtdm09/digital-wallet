@@ -11,6 +11,16 @@ A mobile wallet for receiving, storing and presenting **Verifiable Credentials**
 - Stores and manages credentials on the phone, with search and filters
 - Presents credentials to a verifier, letting the user choose which fields to share
 
+## Demo
+
+
+
+https://github.com/user-attachments/assets/6114e344-6076-41c2-ae7a-5b970cedad9f
+
+
+
+
+
 ## Screenshots
 
 <img src="screenshots/01-welcome.jpg" alt="Welcome screen" width="180"> <img src="screenshots/02-create-wallet.jpg" alt="Creating a wallet" width="180"> <img src="screenshots/03-credentials.jpg" alt="List of credentials" width="180"> <img src="screenshots/04-search.jpg" alt="Searching credentials" width="180">
